@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DigitalCompany Backups</title>
+<style>body{font-family:system-ui,sans-serif;max-width:720px;margin:40px auto;padding:0 16px;line-height:1.6;color:#222}h1{font-size:1.6em}footer{margin-top:40px;font-size:.9em;color:#666}</style>
+</head>
+<body>
+<h1>DigitalCompany Backups</h1>
+<p>DigitalCompany Backups is a private tool used by a single owner. It connects the owner's own server to the owner's own Google Drive.</p>
+<h2>What it does</h2>
+<ul>
+<li>Uploads the owner's backup archives, which are encrypted on the owner's server before upload, to one folder that the tool creates in the owner's Google Drive.</li>
+<li>Checks each uploaded file against its checksum to confirm it arrived intact.</li>
+<li>Removes old backup copies that it uploaded itself after a set retention period.</li>
+<li>Reads, without changing or deleting anything, files in one folder of the owner's Drive that the owner has chosen, so the owner's own tools can use the owner's own files.</li>
+</ul>
+<h2>Google access</h2>
+<ul>
+<li><code>drive.file</code>: create and manage only the files and folders the tool creates itself (the backup folder).</li>
+<li><code>drive.readonly</code>: read-only access, used only for the folder the owner has chosen. The tool never edits or deletes the owner's files.</li>
+</ul>
+<p>The tool is not offered to the public, and nobody other than the owner signs in to it.</p>
+<p><a href="privacy.html">Privacy Policy</a></p>
+<footer>Contact: <a href="https://github.com/DigitalCompanyAI/digitalcompanyai.github.io/issues">GitHub issues of this site</a></footer>
+</body>
+</html>
